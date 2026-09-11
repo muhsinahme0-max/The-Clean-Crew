@@ -1,0 +1,10 @@
+[[redirects]]
+  from = "/pricing"
+  to = "/pricing/index.html"
+  status = 200
+
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"

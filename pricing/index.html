@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PWX957NT');</script>
+<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JHHLF0FY62"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JHHLF0FY62');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — The Clean Crew</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy:      #0A1628;
+    --teal:      #0FA37F;
+    --teal-light:#E6F7F2;
+    --teal-mid:  #0D8F6E;
+    --white:     #FFFFFF;
+    --bg:        #F8F9FA;
+    --text:      #1F2937;
+    --muted:     #6B7280;
+    --border:    #E5E7EB;
+    --gold:      #F59E0B;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #142848 100%);
+    padding: 80px 5% 60px;
+    text-align: center;
+  }
+
+  .hero-eyebrow {
+    display: inline-block;
+    background: rgba(15,163,127,0.15);
+    border: 1px solid rgba(15,163,127,0.3);
+    color: #4ECCA3;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 100px;
+    margin-bottom: 20px;
+  }
+
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    color: var(--white);
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+    line-height: 1.1;
+  }
+
+  .hero h1 span { color: #4ECCA3; }
+
+  .hero p {
+    font-size: 17px;
+    color: rgba(255,255,255,0.6);
+    max-width: 520px;
+    margin: 0 auto 32px;
+    line-height: 1.7;
+  }
+
+  .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--teal);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: none;
+    cursor: pointer;
+  }
+
+  .hero-cta:hover { background: var(--teal-mid); transform: translateY(-1px); }
+
+  /* ── PRICING SECTION ── */
+  .pricing-section {
+    padding: 80px 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .section-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(26px, 3.5vw, 38px);
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+
+  .section-sub {
+    font-size: 16px;
+    color: var(--muted);
+    max-width: 520px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  /* ── FREQUENCY TOGGLE ── */
+  .frequency-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 4px;
+    width: fit-content;
+    margin: 0 auto 48px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+
+  .freq-btn {
+    padding: 10px 24px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: transparent;
+    color: var(--muted);
+    position: relative;
+  }
+
+  .freq-btn.active {
+    background: var(--navy);
+    color: var(--white);
+  }
+
+  .freq-badge {
+    position: absolute;
+    top: -8px;
+    right: -4px;
+    background: var(--teal);
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 100px;
+    letter-spacing: 0.04em;
+  }
+
+  /* ── SIZE SELECTOR ── */
+  .size-selector {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+  }
+
+  .size-btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    border: 2px solid var(--border);
+    cursor: pointer;
+    transition: all 0.2s;
+    background: var(--white);
+    color: var(--muted);
+  }
+
+  .size-btn.active {
+    border-color: var(--teal);
+    background: var(--teal-light);
+    color: var(--teal-mid);
+  }
+
+  /* ── PRICING CARDS ── */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 48px;
+  }
+
+  .pricing-card {
+    background: var(--white);
+    border-radius: 16px;
+    border: 2px solid var(--border);
+    overflow: hidden;
+    transition: all 0.3s;
+    position: relative;
+  }
+
+  .pricing-card:hover {
+    border-color: var(--teal);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 48px rgba(15,163,127,0.12);
+  }
+
+  .pricing-card.popular {
+    border-color: var(--teal);
+    box-shadow: 0 8px 32px rgba(15,163,127,0.15);
+  }
+
+  .popular-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: var(--teal);
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 100px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .card-header {
+    padding: 28px 28px 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--teal-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 14px;
+  }
+
+  .card-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+
+  .card-desc {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .card-pricing {
+    padding: 20px 28px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+  }
+
+  .price-size {
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .price-amount {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .price-amount.highlighted {
+    color: var(--teal);
+  }
+
+  .card-includes {
+    padding: 20px 28px 24px;
+  }
+
+  .includes-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+
+  .include-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.5;
+  }
+
+  .include-check {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--teal-light);
+    color: var(--teal);
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+    font-weight: 700;
+  }
+
+  .card-cta {
+    margin: 0 28px 24px;
+    display: block;
+    text-align: center;
+    background: var(--navy);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 14px;
+    padding: 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: none;
+    cursor: pointer;
+    width: calc(100% - 56px);
+  }
+
+  .pricing-card.popular .card-cta {
+    background: var(--teal);
+  }
+
+  .card-cta:hover { opacity: 0.9; transform: translateY(-1px); }
+
+  /* ── ADD-ONS ── */
+  .addons-section {
+    background: var(--white);
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    padding: 40px;
+    margin-bottom: 48px;
+  }
+
+  .addons-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .addons-header h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .addons-header p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  .addons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+
+  .addon-item {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    transition: all 0.2s;
+  }
+
+  .addon-item:hover {
+    border-color: var(--teal);
+    background: var(--teal-light);
+  }
+
+  .addon-icon { font-size: 20px; margin-bottom: 8px; }
+
+  .addon-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+
+  .addon-price {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--teal);
+  }
+
+  /* ── GUARANTEE ── */
+  .guarantee-band {
+    background: linear-gradient(135deg, var(--navy), #142848);
+    border-radius: 20px;
+    padding: 48px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+    margin-bottom: 48px;
+  }
+
+  .guarantee-left h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 14px;
+    letter-spacing: -0.01em;
+  }
+
+  .guarantee-left p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.7;
+  }
+
+  .guarantee-items {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .guarantee-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+
+  .g-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .g-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--white);
+  }
+
+  .g-sub {
+    font-size: 12px;
+    color: rgba(255,255,255,0.45);
+    margin-top: 2px;
+  }
+
+  /* ── FAQ ── */
+  .faq-section {
+    margin-bottom: 80px;
+  }
+
+  .faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 40px;
+  }
+
+  .faq-item {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .faq-item.open { border-color: rgba(15,163,127,0.3); }
+
+  .faq-q {
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    gap: 12px;
+  }
+
+  .faq-q span {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+    line-height: 1.4;
+  }
+
+  .faq-icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--teal-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: var(--teal);
+    flex-shrink: 0;
+    transition: all 0.3s;
+    font-weight: 700;
+  }
+
+  .faq-item.open .faq-icon {
+    background: var(--teal);
+    color: white;
+    transform: rotate(45deg);
+  }
+
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .faq-item.open .faq-a { max-height: 200px; }
+
+  .faq-a-inner {
+    padding: 0 20px 16px;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+  }
+
+  /* ── BOTTOM CTA ── */
+  .bottom-cta {
+    background: var(--teal);
+    border-radius: 20px;
+    padding: 56px 40px;
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .bottom-cta h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 12px;
+    letter-spacing: -0.01em;
+  }
+
+  .bottom-cta p {
+    font-size: 16px;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 28px;
+  }
+
+  .cta-white {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--white);
+    color: var(--teal);
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: none;
+    cursor: pointer;
+  }
+
+  .cta-white:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .pricing-grid { grid-template-columns: 1fr; }
+    .addons-grid { grid-template-columns: repeat(2, 1fr); }
+    .guarantee-band { grid-template-columns: 1fr; }
+    .faq-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 600px) {
+    .addons-grid { grid-template-columns: 1fr 1fr; }
+    .pricing-section { padding: 48px 4%; }
+  }
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '506386857472129');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=506386857472129&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWX957NT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">Transparent Pricing</div>
+  <h1>Simple, Honest <span>Pricing.</span><br>No Surprises.</h1>
+  <p>Know exactly what you're paying before we show up. Select your home size and cleaning type and get your price instantly.</p>
+  <a href="https://book.housecallpro.com/book/The-Clean-Crew/e05ffd94a82a49ceb6731ddff8866686?v2=true" class="hero-cta" target="_blank">Book Now →</a>
+</section>
+
+<!-- PRICING -->
+<div class="pricing-section">
+
+  <!-- Frequency Toggle -->
+  <div class="frequency-toggle">
+    <button class="freq-btn active" onclick="setFreq('once', this)">One-Time</button>
+    <button class="freq-btn" onclick="setFreq('weekly', this)">
+      Weekly
+      <span class="freq-badge">SAVE 15%</span>
+    </button>
+    <button class="freq-btn" onclick="setFreq('biweekly', this)">
+      Bi-Weekly
+      <span class="freq-badge">SAVE 10%</span>
+    </button>
+    <button class="freq-btn" onclick="setFreq('monthly', this)">Monthly</button>
+  </div>
+
+  <div class="section-header">
+    <div class="section-eyebrow">Residential Cleaning</div>
+    <h2 class="section-title">Choose Your Clean</h2>
+    <p class="section-sub">All prices are per visit. Select your frequency above to see recurring discounts applied automatically.</p>
+  </div>
+
+  <!-- Pricing Cards -->
+  <div class="pricing-grid">
+
+    <!-- Standard -->
+    <div class="pricing-card">
+      <div class="card-header">
+        <div class="card-icon">🧹</div>
+        <div class="card-name">Standard Clean</div>
+        <div class="card-desc">Regular maintenance clean to keep your home fresh and tidy every visit.</div>
+      </div>
+      <div class="card-pricing">
+        <div class="price-row">
+          <span class="price-size">1 Bed / 1 Bath</span>
+          <span class="price-amount" id="std-1b">$150</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">2 Bed / 1–2 Bath</span>
+          <span class="price-amount" id="std-2b">$180</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">3 Bed / 2 Bath</span>
+          <span class="price-amount" id="std-3b">$220</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">4 Bed / 2–3 Bath</span>
+          <span class="price-amount" id="std-4b">$280</span>
+        </div>
+      </div>
+      <div class="card-includes">
+        <div class="includes-label">What's Included</div>
+        <div class="include-item"><span class="include-check">✓</span>Dusting all surfaces</div>
+        <div class="include-item"><span class="include-check">✓</span>Vacuum & mop floors</div>
+        <div class="include-item"><span class="include-check">✓</span>Bathrooms cleaned & sanitized</div>
+        <div class="include-item"><span class="include-check">✓</span>Kitchen surfaces wiped down</div>
+        <div class="include-item"><span class="include-check">✓</span>Trash removed</div>
+      </div>
+      <button class="card-cta" onclick="window.open('https://book.housecallpro.com/book/The-Clean-Crew/e05ffd94a82a49ceb6731ddff8866686?v2=true')">Book Standard Clean</button>
+    </div>
+
+    <!-- Deep Clean -->
+    <div class="pricing-card popular">
+      <div class="popular-badge">Most Popular</div>
+      <div class="card-header">
+        <div class="card-icon">✨</div>
+        <div class="card-name">Deep Clean</div>
+        <div class="card-desc">Top to bottom intensive clean. Perfect for first-time clients or seasonal resets.</div>
+      </div>
+      <div class="card-pricing">
+        <div class="price-row">
+          <span class="price-size">1 Bed / 1 Bath</span>
+          <span class="price-amount highlighted" id="deep-1b">$250</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">2 Bed / 1–2 Bath</span>
+          <span class="price-amount highlighted" id="deep-2b">$320</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">3 Bed / 2 Bath</span>
+          <span class="price-amount highlighted" id="deep-3b">$400</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">4 Bed / 2–3 Bath</span>
+          <span class="price-amount highlighted" id="deep-4b">$500</span>
+        </div>
+      </div>
+      <div class="card-includes">
+        <div class="includes-label">Everything in Standard Plus</div>
+        <div class="include-item"><span class="include-check">✓</span>Inside oven & microwave</div>
+        <div class="include-item"><span class="include-check">✓</span>Baseboards & door frames</div>
+        <div class="include-item"><span class="include-check">✓</span>Light fixtures & ceiling fans</div>
+        <div class="include-item"><span class="include-check">✓</span>Inside fridge</div>
+        <div class="include-item"><span class="include-check">✓</span>Window sills & tracks</div>
+      </div>
+      <button class="card-cta" onclick="window.open('https://book.housecallpro.com/book/The-Clean-Crew/e05ffd94a82a49ceb6731ddff8866686?v2=true')">Book Deep Clean</button>
+    </div>
+
+    <!-- Move In/Out -->
+    <div class="pricing-card">
+      <div class="card-header">
+        <div class="card-icon">📦</div>
+        <div class="card-name">Move-In / Move-Out</div>
+        <div class="card-desc">Full property clean for moving in or out. Get your deposit back guaranteed.</div>
+      </div>
+      <div class="card-pricing">
+        <div class="price-row">
+          <span class="price-size">1 Bed / 1 Bath</span>
+          <span class="price-amount" id="move-1b">$300</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">2 Bed / 1–2 Bath</span>
+          <span class="price-amount" id="move-2b">$380</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">3 Bed / 2 Bath</span>
+          <span class="price-amount" id="move-3b">$450</span>
+        </div>
+        <div class="price-row">
+          <span class="price-size">4 Bed / 2–3 Bath</span>
+          <span class="price-amount" id="move-4b">$550</span>
+        </div>
+      </div>
+      <div class="card-includes">
+        <div class="includes-label">Everything in Deep Clean Plus</div>
+        <div class="include-item"><span class="include-check">✓</span>Inside all cabinets & drawers</div>
+        <div class="include-item"><span class="include-check">✓</span>All appliances inside & out</div>
+        <div class="include-item"><span class="include-check">✓</span>Walls spot cleaned</div>
+        <div class="include-item"><span class="include-check">✓</span>Interior windows</div>
+        <div class="include-item"><span class="include-check">✓</span>Garage sweep (if applicable)</div>
+      </div>
+      <button class="card-cta" onclick="window.open('https://book.housecallpro.com/book/The-Clean-Crew/e05ffd94a82a49ceb6731ddff8866686?v2=true')">Book Move Clean</button>
+    </div>
+
+  </div>
+
+  <!-- ADD-ONS -->
+  <div class="addons-section">
+    <div class="addons-header">
+      <div>
+        <h3>Premium Add-Ons</h3>
+        <p>Add any of the following to any cleaning service at checkout.</p>
+      </div>
+    </div>
+    <div class="addons-grid">
+      <div class="addon-item">
+        <div class="addon-icon">🪟</div>
+        <div class="addon-name">Interior Window Cleaning</div>
+        <div class="addon-price">+$75</div>
+      </div>
+      <div class="addon-item">
+        <div class="addon-icon">🧊</div>
+        <div class="addon-name">Inside Refrigerator</div>
+        <div class="addon-price">+$50</div>
+      </div>
+      <div class="addon-item">
+        <div class="addon-icon">🍳</div>
+        <div class="addon-name">Inside Oven</div>
+        <div class="addon-price">+$50</div>
+      </div>
+      <div class="addon-item">
+        <div class="addon-icon">🚪</div>
+        <div class="addon-name">Inside Cabinets</div>
+        <div class="addon-price">+$35</div>
+      </div>
+      <div class="addon-item">
+        <div class="addon-icon">👕</div>
+        <div class="addon-name">Laundry Wash & Fold</div>
+        <div class="addon-price">+$45</div>
+      </div>
+      <div class="addon-item">
+        <div class="addon-icon">🐾</div>
+        <div class="addon-name">Pet Home Surcharge</div>
+        <div class="addon-price">+$25</div>
+      </div>
+      <div class="addon-item">
+        <div class="addon-icon">📐</div>
+        <div class="addon-name">Baseboard Cleaning</div>
+        <div class="addon-price">+$25</div>
+      </div>
+      <div class="addon-item">
+        <div class="addon-icon">⚡</div>
+        <div class="addon-name">Same-Day / Rush Booking</div>
+        <div class="addon-price">+$75</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GUARANTEE -->
+  <div class="guarantee-band">
+    <div class="guarantee-left">
+      <h3>Our 100% Satisfaction Guarantee</h3>
+      <p>We stand behind every single clean. If something isn't right, we come back within 24 hours and fix it at no charge. No arguments, no fine print.</p>
+    </div>
+    <div class="guarantee-items">
+      <div class="guarantee-item">
+        <span class="g-icon">🛡️</span>
+        <div>
+          <div class="g-text">Fully Insured & Bonded</div>
+          <div class="g-sub">Every visit is covered end to end</div>
+        </div>
+      </div>
+      <div class="guarantee-item">
+        <span class="g-icon">✅</span>
+        <div>
+          <div class="g-text">Background Checked Staff</div>
+          <div class="g-sub">Trusted professionals in your home</div>
+        </div>
+      </div>
+      <div class="guarantee-item">
+        <span class="g-icon">🔄</span>
+        <div>
+          <div class="g-text">Free Re-Clean If Not Satisfied</div>
+          <div class="g-sub">We make it right, no questions asked</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <div class="section-header">
+      <div class="section-eyebrow">Common Questions</div>
+      <h2 class="section-title">Pricing FAQ</h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>Do you bring your own supplies?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Yes — we bring all cleaning supplies and equipment to every job. You don't need to provide anything.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>How do recurring discounts work?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Weekly clients save 15% and bi-weekly clients save 10% off every visit automatically. The discount applies to the base service price.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>What if my home is larger than 4 bedrooms?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Give us a call at (612) 499-7246 and we'll put together a custom quote for your space.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>Do I need to be home during the clean?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Not at all. Many of our clients provide access and we handle everything while they're at work. All staff are background checked.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>What is your cancellation policy?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">We ask for at least 24 hours notice to cancel or reschedule. Late cancellations may incur a small fee.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>Do you clean commercial spaces too?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Yes. We clean offices, daycares, medical facilities, and more. Call us at (612) 499-7246 for commercial pricing.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM CTA -->
+  <div class="bottom-cta">
+    <h2>Ready to Book Your Clean?</h2>
+    <p>Takes 2 minutes. We confirm within the hour.</p>
+    <a href="https://book.housecallpro.com/book/The-Clean-Crew/e05ffd94a82a49ceb6731ddff8866686?v2=true" class="cta-white" target="_blank">Book Instantly →</a>
+  </div>
+
+</div>
+
+<script>
+  // Pricing data per frequency
+  const prices = {
+    once:     { std: [150,180,220,280], deep: [250,320,400,500], move: [300,380,450,550] },
+    weekly:   { std: [128,153,187,238], deep: [213,272,340,425], move: [255,323,383,468] },
+    biweekly: { std: [135,162,198,252], deep: [225,288,360,450], move: [270,342,405,495] },
+    monthly:  { std: [150,180,220,280], deep: [250,320,400,500], move: [300,380,450,550] },
+  };
+
+  function setFreq(freq, btn) {
+    document.querySelectorAll('.freq-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const p = prices[freq];
+    const sizes = ['1b','2b','3b','4b'];
+    sizes.forEach((s, i) => {
+      document.getElementById('std-' + s).textContent  = '$' + p.std[i];
+      document.getElementById('deep-' + s).textContent = '$' + p.deep[i];
+      document.getElementById('move-' + s).textContent = '$' + p.move[i];
+    });
+  }
+
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+</script>
+</body>
+</html>

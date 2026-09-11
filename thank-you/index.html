@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request Received — The Clean Crew</title>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PWX957NT');</script>
+<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JHHLF0FY62"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JHHLF0FY62');
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Instrument+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0d0d0d;
+  --ink2:#2a2a2a;
+  --ink3:#555;
+  --dust:#f5f2ed;
+  --cream:#faf8f4;
+  --white:#ffffff;
+  --teal:#0fa37f;
+  --teal-light:#e6f7f3;
+  --teal-mid:#1bc49a;
+  --border:#e2ddd6;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Instrument Sans',sans-serif;
+}
+html{font-size:16px}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+
+nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1.1rem 5%;
+  background:rgba(250,248,244,0.97);
+  border-bottom:1px solid var(--border);
+}
+.logo{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-0.01em}
+.logo span{color:var(--teal)}
+.nav-phone{font-size:0.85rem;color:var(--ink3);text-decoration:none;transition:color 0.2s}
+.nav-phone:hover{color:var(--teal)}
+
+.main{flex:1;display:flex;align-items:center;justify-content:center;padding:5rem 5%}
+
+.card{
+  background:var(--white);
+  border-radius:28px;
+  padding:3.5rem;
+  max-width:560px;
+  width:100%;
+  text-align:center;
+  border:1px solid var(--border);
+  box-shadow:0 8px 48px rgba(13,13,13,0.08);
+}
+.check-circle{
+  width:72px;height:72px;border-radius:50%;
+  background:var(--teal-light);
+  border:2px solid rgba(15,163,127,0.25);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.75rem;margin:0 auto 2rem;
+}
+.card-tag{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--teal);font-weight:500;margin-bottom:0.75rem}
+.card-title{font-family:var(--serif);font-size:2.25rem;font-weight:700;line-height:1.1;letter-spacing:-0.02em;margin-bottom:1rem}
+.card-title em{font-style:italic;color:var(--teal)}
+.card-body{font-size:0.95rem;color:var(--ink3);line-height:1.75;font-weight:300;margin-bottom:2rem}
+.card-divider{width:100%;height:1px;background:var(--border);margin:2rem 0}
+
+.next-steps{text-align:left;display:flex;flex-direction:column;gap:1.25rem;margin-bottom:2.5rem}
+.next-item{display:flex;align-items:flex-start;gap:14px}
+.next-num{width:30px;height:30px;border-radius:50%;background:var(--teal-light);border:1px solid rgba(15,163,127,0.2);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:0.85rem;font-weight:700;color:var(--teal);flex-shrink:0;margin-top:1px}
+.next-label{font-size:0.88rem;font-weight:500;margin-bottom:2px}
+.next-sub{font-size:0.8rem;color:var(--ink3);font-weight:300;line-height:1.5}
+
+.btn-dark{background:var(--ink);color:var(--white);font-family:var(--sans);font-size:0.875rem;font-weight:500;padding:0.85rem 2rem;border-radius:100px;border:none;cursor:pointer;text-decoration:none;transition:background 0.2s,transform 0.15s;display:inline-flex;align-items:center;gap:8px}
+.btn-dark:hover{background:var(--teal);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--ink);font-family:var(--sans);font-size:0.875rem;font-weight:400;padding:0.85rem 2rem;border-radius:100px;border:1.5px solid var(--border);cursor:pointer;text-decoration:none;transition:border-color 0.2s,transform 0.15s;display:inline-flex;align-items:center}
+.btn-outline:hover{border-color:var(--ink);transform:translateY(-2px)}
+.cta-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+
+.card-contact{font-size:0.82rem;color:var(--ink3);margin-top:1.75rem;font-weight:300}
+.card-contact a{color:var(--teal);font-weight:500;text-decoration:none}
+.card-contact a:hover{text-decoration:underline}
+
+footer{background:var(--ink2);padding:1.75rem 5%;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,0.06)}
+.foot-logo{font-family:var(--serif);font-size:1.1rem;font-weight:700;color:var(--white);text-decoration:none}
+.foot-logo span{color:var(--teal)}
+.foot-copy{font-size:0.75rem;color:rgba(255,255,255,0.25)}
+
+@media(max-width:600px){
+  .card{padding:2rem 1.5rem}
+  .card-title{font-size:1.75rem}
+  .cta-row{flex-direction:column;align-items:center}
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '506386857472129');
+fbq('track', 'PageView');
+fbq('track', 'Lead');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=506386857472129&ev=PageView&noscript=1"/>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=506386857472129&ev=Lead&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWX957NT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav>
+  <a href="/" class="logo">The Clean <span>Crew</span></a>
+  <a href="tel:6124997246" class="nav-phone">(612) 499-7246</a>
+</nav>
+
+<main class="main">
+  <div class="card">
+    <div class="check-circle">✓</div>
+    <div class="card-tag">Request Received</div>
+    <h1 class="card-title">You're all <em>set.</em></h1>
+    <p class="card-body">Your cleaning date is locked in. A member of our team will personally reach out shortly with a call or text to confirm your details and make sure everything is just right.</p>
+<div id="cc-booking-summary" style="display:none;margin:14px auto 0;max-width:340px;background:#f0faf8;border:1px solid #cdeae5;border-radius:14px;padding:14px 18px;">
+  <div style="font-size:11px;font-weight:700;letter-spacing:1px;color:#1D9E8F;text-transform:uppercase;">Your booking</div>
+  <div id="cc-booking-line" style="font-size:17px;font-weight:700;color:#0F2A43;margin-top:4px;">📅</div>
+</div>
+<script>
+(function(){
+  try {
+    var d = sessionStorage.getItem('cc-booking-date');
+    var t = sessionStorage.getItem('cc-booking-time');
+    if (d && t) {
+      var parts = d.split('-');
+      var dt = new Date(parts[0], parts[1]-1, parts[2]);
+      var nice = dt.toLocaleDateString('en-US', { weekday:'long', month:'long', day:'numeric' });
+      document.getElementById('cc-booking-line').textContent = '📅 ' + nice + ' at ' + t;
+      document.getElementById('cc-booking-summary').style.display = 'block';
+    }
+  } catch(e) {}
+})();
+</script>
+
+    <div class="card-divider"></div>
+
+    <div class="next-steps">
+      <div class="next-item">
+        <div class="next-num">1</div>
+        <div>
+          <div class="next-label">We review your request</div>
+          <div class="next-sub">Our team looks over your selections and confirms availability.</div>
+        </div>
+      </div>
+      <div class="next-item">
+        <div class="next-num">2</div>
+        <div>
+          <div class="next-label">We reach out within the hour</div>
+          <div class="next-sub">Expect a call or text to confirm your date, time, and final price.</div>
+        </div>
+      </div>
+      <div class="next-item">
+        <div class="next-num">3</div>
+        <div>
+          <div class="next-label">We show up and get it done</div>
+          <div class="next-sub">Our crew arrives on time, cleans thoroughly, and backs the work with our satisfaction guarantee.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a href="/" class="btn-dark">Back to Home</a>
+      <a href="tel:6124997246" class="btn-outline">📞 Call Us Now</a>
+    </div>
+
+    <p class="card-contact">Questions? Reach us at <a href="tel:6124997246">(612) 499-7246</a> or <a href="mailto:thecleancrewmn@gmail.com">thecleancrewmn@gmail.com</a></p>
+  </div>
+</main>
+
+<footer>
+  <a href="/" class="foot-logo">The Clean <span>Crew</span></a>
+  <span class="foot-copy">© 2025 The Clean Crew LLC. All rights reserved.</span>
+</footer>
+
+</body>
+</html>
