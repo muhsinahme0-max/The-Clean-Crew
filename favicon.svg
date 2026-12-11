@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="31" fill="#ffffff"/>
+  <circle cx="32" cy="32" r="28.5" fill="none" stroke="#05a0b0" stroke-width="5"/>
+  <!-- roof -->
+  <path d="M10 44 L27 27 L37 37" fill="none" stroke="#061c3e" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- window -->
+  <rect x="22.5" y="36" width="9" height="9" rx="1" fill="#05a0b0"/>
+  <!-- broom handle -->
+  <path d="M51 12 L45.5 27" stroke="#061c3e" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- broom head (fan) -->
+  <path d="M41 26 L50 29.5 L52 44 Q44 44 38 40 Z" fill="#05a0b0"/>
+  <!-- sparkle -->
+  <path d="M24 9 Q25.2 16 31 17 Q25.2 18 24 25 Q22.8 18 17 17 Q22.8 16 24 9 Z" fill="#05a0b0"/>
+  <!-- small sparkle -->
+  <path d="M36 13 Q36.5 16 39 16.5 Q36.5 17 36 20 Q35.5 17 33 16.5 Q35.5 16 36 13 Z" fill="#061c3e"/>
+</svg>
