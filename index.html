@@ -83,9 +83,9 @@ nav{
 /* mobile nav */
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
 .hamburger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:all 0.3s}
-.mobile-menu{display:none;position:fixed;inset:0;z-index:190;background:var(--cream);padding:6rem 7% 3rem;flex-direction:column;gap:2rem}
+.mobile-menu{display:none;position:fixed;inset:0;z-index:190;background:var(--cream);padding:5.5rem 7% 2rem;flex-direction:column;gap:1rem;overflow-y:auto}
 .mobile-menu.open{display:flex}
-.mobile-menu a{font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--border);padding-bottom:1rem}
+.mobile-menu a{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--border);padding-bottom:1rem}
 .mobile-menu a:last-child{border:none}
 
 /* ── QUOTE OVERLAY ── */
@@ -163,27 +163,24 @@ h1.h1 em{font-style:italic;color:var(--teal)}
 .trust-num{font-family:var(--serif);font-size:1.75rem;font-weight:700;color:var(--ink);letter-spacing:-0.02em}
 .trust-label{font-size:0.75rem;color:var(--ink3);font-weight:300;margin-top:2px}
 
-/* ── TYPE SPLIT ── */
-#type-split{background:var(--ink);display:grid;grid-template-columns:1fr 1fr;min-height:420px}
-.split-side{padding:4rem 5%;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;cursor:pointer;transition:background 0.35s}
-.split-side.home:hover{background:#1a1a1a}
-.split-side.biz{background:var(--teal)}
-.split-side.biz:hover{background:var(--teal-mid)}
-.split-divider{width:1px;background:rgba(255,255,255,0.1)}
-.split-tag{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.12em;font-weight:500;margin-bottom:1rem;opacity:0.6}
-.split-side.home .split-tag{color:var(--dust)}
-.split-side.biz .split-tag{color:rgba(255,255,255,0.7)}
-.split-title{font-family:var(--serif);font-size:clamp(1.75rem,3vw,2.75rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;margin-bottom:1rem}
-.split-side.home .split-title,.split-side.biz .split-title{color:var(--white)}
-.split-desc{font-size:0.875rem;line-height:1.7;font-weight:300;margin-bottom:2rem;max-width:380px}
-.split-side.home .split-desc{color:rgba(255,255,255,0.55)}
-.split-side.biz .split-desc{color:rgba(255,255,255,0.75)}
-.split-btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-size:0.875rem;font-weight:500;padding:0.75rem 1.75rem;border-radius:100px;border:none;cursor:pointer;transition:all 0.2s;text-decoration:none}
-.split-side.home .split-btn{background:var(--white);color:var(--ink)}
-.split-side.home .split-btn:hover{background:var(--teal);color:var(--white)}
-.split-side.biz .split-btn{background:rgba(255,255,255,0.15);color:var(--white);border:1px solid rgba(255,255,255,0.3)}
-.split-side.biz .split-btn:hover{background:rgba(255,255,255,0.25)}
-.split-num{position:absolute;bottom:2rem;right:2.5rem;font-family:var(--serif);font-size:5rem;font-weight:700;opacity:0.06;line-height:1;pointer-events:none;color:var(--white)}
+/* ── RECENT COMMERCIAL WORK ── */
+.recent-strip{background:var(--ink);color:rgba(255,255,255,0.78);padding:1.15rem 7%;display:flex;justify-content:center;align-items:baseline;gap:0.6rem 2rem;flex-wrap:wrap;font-size:0.95rem;line-height:1.6}
+.recent-strip strong{font-family:var(--serif);font-weight:700;color:var(--white)}
+.recent-strip a{color:var(--white);font-weight:500;text-underline-offset:4px;text-decoration-color:var(--teal-mid);text-decoration-thickness:2px}
+.recent-strip a:hover{color:var(--teal-mid)}
+
+/* ── RESIDENTIAL / COMMERCIAL SPLIT ── */
+#type-split{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--cream)}
+.split-panel{position:relative;overflow:hidden;min-height:540px;display:flex;align-items:flex-end;background:var(--ink2)}
+.split-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%;transition:transform 0.8s ease}
+.split-panel:hover img{transform:scale(1.03)}
+.split-panel::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(13,13,13,0.88) 0%,rgba(13,13,13,0.55) 42%,rgba(13,13,13,0.12) 100%)}
+.split-body{position:relative;z-index:1;padding:3.5rem 7%;color:var(--white)}
+.split-panel:first-child .split-body{padding-left:14%}
+.split-title{font-family:var(--serif);font-size:clamp(1.9rem,3.2vw,3rem);font-weight:700;line-height:1.1;letter-spacing:-0.02em;margin-bottom:0.75rem}
+.split-desc{font-size:1rem;line-height:1.65;color:rgba(255,255,255,0.86);margin-bottom:1.75rem;max-width:400px}
+.split-btn{display:inline-flex;align-items:center;font-size:0.9rem;font-weight:500;padding:0.85rem 1.9rem;border-radius:100px;background:var(--white);color:var(--ink);text-decoration:none;transition:background 0.2s,color 0.2s}
+.split-btn:hover{background:var(--ink);color:var(--white)}
 
 /* ── MARQUEE ── */
 .marquee-wrap{overflow:hidden;background:var(--teal);padding:0.9rem 0;white-space:nowrap}
@@ -254,7 +251,7 @@ h1.h1 em{font-style:italic;color:var(--teal)}
 .rev-person{display:flex;align-items:center;gap:10px}
 .rev-avatar{width:36px;height:36px;border-radius:50%;background:rgba(15,163,127,0.15);border:0.5px solid rgba(15,163,127,0.3);display:flex;align-items:center;justify-content:center;font-size:0.8rem;font-weight:500;color:var(--teal)}
 .rev-name{font-size:0.85rem;font-weight:500;color:var(--white)}
-.rev-loc{font-size:0.75rem;color:rgba(255,255,255,0.35)}
+.rev-loc{font-size:0.75rem;color:rgba(255,255,255,0.6)}
 
 /* ── AREAS ── */
 #areas{padding:6rem 7%}
@@ -308,13 +305,17 @@ footer{background:var(--ink2);padding:3rem 7%;display:flex;justify-content:space
 .foot-links{display:flex;gap:2rem;list-style:none;flex-wrap:wrap}
 .foot-links a{font-size:0.8rem;color:rgba(255,255,255,0.4);text-decoration:none;transition:color 0.2s}
 .foot-links a:hover{color:rgba(255,255,255,0.8)}
-.foot-copy{font-size:0.75rem;color:rgba(255,255,255,0.25)}
+.foot-copy{font-size:0.75rem;color:rgba(255,255,255,0.6)}
+.foot-address{font-style:normal;font-size:0.82rem;line-height:1.6;color:rgba(255,255,255,0.7);margin-top:0.5rem}
 
 /* ── ANIMATIONS ── */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity 0.7s ease,transform 0.7s ease}
 .reveal.on{opacity:1;transform:none}
 
 /* ── RESPONSIVE ── */
+@media(max-width:1240px){.nav-links{gap:1.35rem}.nav-phone{display:none}}
+@media(max-width:1020px){.nav-links{display:none}.hamburger{display:flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.split-panel img{transition:none}.split-panel:hover img{transform:none}}
 @media(max-width:900px){
   .topbar{display:none}
   #hero{grid-template-columns:1fr}
@@ -322,7 +323,9 @@ footer{background:var(--ink2);padding:3rem 7%;display:flex;justify-content:space
   .hero-right::after{background:linear-gradient(to bottom,var(--cream) 0%,transparent 40%)}
   .hero-left{padding:2.5rem 5%}
   #type-split{grid-template-columns:1fr}
-  .split-divider{display:none}
+  .split-panel{min-height:420px}
+  .split-body,.split-panel:first-child .split-body{padding:2.5rem 7%}
+  .recent-strip{justify-content:flex-start}
   .services-intro{grid-template-columns:1fr;gap:1.5rem}
   .services-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}
   .svc-card{min-height:240px}
@@ -372,6 +375,14 @@ src="https://www.facebook.com/tr?id=506386857472129&ev=PageView&noscript=1"/>
       "url": "https://thecleancrewmn.com/",
       "telephone": "+1-612-499-7246",
       "email": "thecleancrewmn@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4124 Quebec Ave N, Suite 301",
+        "addressLocality": "Minneapolis",
+        "addressRegion": "MN",
+        "postalCode": "55427",
+        "addressCountry": "US"
+      },
       "description": "Professional residential and commercial cleaning services throughout Minneapolis, Saint Paul and the Twin Cities metro.",
       "areaServed": [
         "Minneapolis, MN",
@@ -455,11 +466,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="#" class="logo">The Clean <span>Crew</span></a>
   <ul class="nav-links">
     <li><a href="#services">Services</a></li>
+    <li><a href="/commercial">Commercial</a></li>
+    <li><a href="/commercial#projects">Recent Projects</a></li>
     <li><a href="#why">About</a></li>
     <li><a href="#areas">Areas</a></li>
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="/apply/" style="color:var(--teal)">Apply to Clean</a></li>
-    <li><a href="tel:6124997246">(612) 499-7246</a></li>
+    <li class="nav-phone"><a href="tel:6124997246">(612) 499-7246</a></li>
     <li><a href="/book/" class="nav-btn">Get a Quote</a></li>
   </ul>
   <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
@@ -470,6 +483,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobile-menu">
   <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="/commercial">Commercial</a>
+  <a href="/commercial#projects">Recent Projects</a>
   <a href="#why" onclick="toggleMenu()">About</a>
   <a href="#areas" onclick="toggleMenu()">Areas</a>
   <a href="#reviews" onclick="toggleMenu()">Reviews</a>
@@ -572,7 +587,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="hero-trust">
       <div><div class="trust-num">100%</div><div class="trust-label">Satisfaction guarantee</div></div>
-      <div><div class="trust-num">Insured</div><div class="trust-label">Licensed & bonded</div></div>
+      <div><div class="trust-num">Insured</div><div class="trust-label">Bonded & fully insured</div></div>
       <div><div class="trust-num">Same-day</div><div class="trust-label">Booking available</div></div>
     </div>
   </div>
@@ -581,24 +596,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- TYPE SPLIT -->
-<div id="type-split">
-  <div class="split-side home" onclick="window.location='/book/'">
-    <div class="split-tag">Residential</div>
-    <div class="split-title">Clean the home you love.</div>
-    <div class="split-desc">Weekly maintenance, deep cleans, move-in/out, and laundry add-ons. We work around your life.</div>
-    <a class="split-btn" href="/book/">Get Home Quote →</a>
-    <div class="split-num">01</div>
+<!-- RECENT COMMERCIAL WORK -->
+<section class="recent-strip" aria-label="Recent commercial work">
+  <p>Recent projects include <strong>Panera Bread</strong> (19 locations), <strong>Victoria's Secret / PINK</strong> at Mall of America, and <strong>Yoyo Donuts</strong>.</p>
+  <a href="/commercial#projects">See recent commercial work</a>
+</section>
+
+<!-- RESIDENTIAL / COMMERCIAL SPLIT -->
+<section id="type-split" aria-label="Choose home or commercial cleaning">
+  <div class="split-panel">
+    <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=1200&q=80&fit=crop" alt="Home being cleaned" loading="lazy">
+    <div class="split-body">
+      <h2 class="split-title">Residential Cleaning</h2>
+      <p class="split-desc">Regular visits, deep cleans and move cleans that fit around your life.</p>
+      <a class="split-btn" href="#services">See home cleaning</a>
+    </div>
   </div>
-  <div class="split-divider"></div>
-  <div class="split-side biz" onclick="window.location='/book/'">
-    <div class="split-tag">Commercial</div>
-    <div class="split-title">Keep your business spotless.</div>
-    <div class="split-desc">Offices, daycares, clinics, community centers. Recurring contracts with priority scheduling.</div>
-    <a class="split-btn" href="/book/">Get Business Quote →</a>
-    <div class="split-num">02</div>
+  <div class="split-panel">
+    <img src="/images/projects/panera/panera-dining-room-wide.webp" alt="Panera Bread dining room after overnight post construction final cleaning" width="1200" height="1600" loading="lazy">
+    <div class="split-body">
+      <h2 class="split-title">Commercial Cleaning</h2>
+      <p class="split-desc">Final cleans, nightly janitorial and floor care for businesses and contractors.</p>
+      <a class="split-btn" href="/commercial">See commercial services</a>
+    </div>
   </div>
-</div>
+</section>
 
 <!-- MARQUEE -->
 <div class="marquee-wrap">
@@ -619,7 +641,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
   <div class="services-mosaic reveal">
     <div class="svc-card">
-      <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=900&q=80&fit=crop" alt="Home cleaning">
+      <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?w=900&q=80&fit=crop" alt="Home cleaning" loading="lazy">
       <div class="svc-overlay">
         <div class="svc-tag">Residential</div>
         <div class="svc-name">Home Cleaning</div>
@@ -628,16 +650,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </div>
     <div class="svc-card">
-      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80&fit=crop" alt="Office cleaning">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80&fit=crop" alt="Office cleaning" loading="lazy">
       <div class="svc-overlay">
         <div class="svc-tag">Commercial</div>
         <div class="svc-name">Business & Office</div>
         <div class="svc-desc">Offices, daycares, clinics. Recurring contract discounts available.</div>
-        <div class="svc-price">From $150 / visit</div>
+        <div class="svc-price">Custom quote after a free walkthrough</div>
       </div>
     </div>
     <div class="svc-card">
-      <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?w=800&q=80&fit=crop" alt="Deep clean">
+      <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?w=800&q=80&fit=crop" alt="Deep clean" loading="lazy">
       <div class="svc-overlay">
         <div class="svc-tag">Deep Clean</div>
         <div class="svc-name">Move-In / Move-Out</div>
@@ -646,7 +668,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </div>
     <div class="svc-card">
-      <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=800&q=80&fit=crop" alt="Laundry add-on">
+      <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=800&q=80&fit=crop" alt="Laundry add-on" loading="lazy">
       <div class="svc-overlay">
         <div class="svc-tag">Add-Ons</div>
         <div class="svc-name">Laundry & Extras</div>
@@ -661,7 +683,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="why">
   <div class="why-grid">
     <div class="why-img reveal">
-      <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=900&q=80&fit=crop" alt="Clean crew at work">
+      <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=900&q=80&fit=crop" alt="Clean crew at work" loading="lazy">
     </div>
     <div class="reveal">
       <div class="sec-tag">Why Us</div>
@@ -679,9 +701,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- PHOTO ROW -->
 <div class="photo-row">
-  <div><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80&fit=crop" alt="Cleaning kitchen"></div>
-  <div><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=80&fit=crop" alt="Cleaning bathroom"></div>
-  <div><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=80&fit=crop" alt="Clean living room"></div>
+  <div><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80&fit=crop" alt="Cleaning kitchen" loading="lazy"></div>
+  <div><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=80&fit=crop" alt="Cleaning bathroom" loading="lazy"></div>
+  <div><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=80&fit=crop" alt="Clean living room" loading="lazy"></div>
 </div>
 
 <!-- PROCESS -->
@@ -722,19 +744,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
   <div class="rev-grid reveal">
     <div class="rev-card">
-      <div class="stars">★★★★★</div>
-      <p class="rev-quote">"Booked them for a deep clean before listing our house. Every surface was spotless — they even cleaned inside the cabinets without being asked. Incredible value."</p>
-      <div class="rev-person"><div class="rev-avatar">SK</div><div><div class="rev-name">Sarah K.</div><div class="rev-loc">Edina, MN</div></div></div>
+      <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+      <p class="rev-quote">"Highly recommend The Clean Crew! We had a same day move out and next day move in, and our original cleaners never showed up. Jamal quickly got a team out to help us on short notice. He was professional, reliable, and offered fair pricing. The cleaning was excellent, and he really came through when we needed it most. I would definitely use them again!"</p>
+      <div class="rev-person"><div class="rev-avatar" aria-hidden="true">K</div><div><div class="rev-name">Kevon</div><div class="rev-loc">Google review</div></div></div>
     </div>
     <div class="rev-card">
-      <div class="stars">★★★★★</div>
-      <p class="rev-quote">"We use The Clean Crew for our daycare every week. Always on time, the right products, and parents have noticed the difference. Couldn't recommend more."</p>
-      <div class="rev-person"><div class="rev-avatar">MT</div><div><div class="rev-name">Marcus T.</div><div class="rev-loc">Plymouth, MN</div></div></div>
+      <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+      <p class="rev-quote">"Absolutely incredible work! They were able to fit me in the same day and did an amazing job. The team was professional, thorough, and exceeded my expectations. I will definitely be working with The Clean Crew again. Highly recommend!"</p>
+      <div class="rev-person"><div class="rev-avatar" aria-hidden="true">NV</div><div><div class="rev-name">Nelly Villalta</div><div class="rev-loc">Google review</div></div></div>
     </div>
     <div class="rev-card">
-      <div class="stars">★★★★★</div>
-      <p class="rev-quote">"Added the laundry service and it's a total game changer. Came home to clean floors, clean bathrooms, and folded clothes put away. I actually cried a little."</p>
-      <div class="rev-person"><div class="rev-avatar">JR</div><div><div class="rev-name">Janelle R.</div><div class="rev-loc">Eagan, MN</div></div></div>
+      <p class="rev-quote">"The Clean Crew did an amazing job cleaning our business. I was impressed by how quickly they got everything done and how clean the space looked afterward. I’m extremely happy with the results and would recommend them to other business owners!!"</p>
+      <div class="rev-person"><div class="rev-avatar" aria-hidden="true">B</div><div><div class="rev-name">Business client</div><div class="rev-loc">Google review</div></div></div>
     </div>
   </div>
 </section>
@@ -816,17 +837,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <footer>
   <div>
     <a href="#" class="foot-logo">The Clean <span>Crew</span></a>
-    <div style="margin-top:0.5rem;font-size:0.78rem;color:rgba(255,255,255,0.3)">Twin Cities & Metro · Insured & Bonded</div>
+    <div style="margin-top:0.5rem;font-size:0.78rem;color:rgba(255,255,255,0.3)">Twin Cities & Metro · Bonded & Fully Insured</div>
+    <address class="foot-address">4124 Quebec Ave N, Suite 301<br>Minneapolis, MN 55427</address>
   </div>
   <ul class="foot-links">
     <li><a href="#services">Services</a></li>
+    <li><a href="/commercial">Commercial</a></li>
     <li><a href="#areas">Areas</a></li>
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="tel:6124997246">(612) 499-7246</a></li>
     <li><a href="mailto:thecleancrewmn@gmail.com">Email Us</a></li>
     <li><a href="/book/">Get a Quote</a></li>
   </ul>
-  <div class="foot-copy">© 2025 The Clean Crew · Minneapolis, MN</div>
+  <div class="foot-copy">© 2026 The Clean Crew</div>
 </footer>
 
 <script>
