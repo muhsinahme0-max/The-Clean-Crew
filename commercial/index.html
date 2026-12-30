@@ -126,6 +126,7 @@ nav{line-height:1.2;position:sticky;top:0;z-index:200;display:flex;align-items:c
 
 .band{background:var(--teal-deep);color:var(--white);padding:4.5rem var(--gut)}
 .band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem}
+.band-sub{margin-top:1rem;font-size:1.05rem;max-width:56ch}
 .band .btn-light:hover{background:var(--ink)}
 
 .request-grid{display:grid;grid-template-columns:5fr 7fr;gap:4rem;align-items:start}
@@ -271,6 +272,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>Post construction final cleans, nightly janitorial and floor care for property managers, contractors and businesses. Family owned, bonded and fully insured.</p>
       <div class="btn-row">
         <a class="btn btn-light" href="#walkthrough">Request a Free Walkthrough</a>
+        <a class="btn btn-line" href="#projects">Check out recent projects</a>
         <a class="btn btn-line" href="tel:6124997246">Call (612) 499-7246</a>
       </div>
     </div></div>
@@ -287,13 +289,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li class="svc"><h3>Floor Strip and Wax and High Speed Buffing</h3><p>Old finish stripped, fresh coats applied and hard floors buffed back to a shine.</p></li>
         <li class="svc"><h3>Carpet Extraction and Tile Steam Cleaning</h3><p>Deep cleaning for traffic lanes, spills, tile and grout.</p></li>
       </ul>
-      <p class="svc-note">Custom quote after a free walkthrough. <a href="#walkthrough">Request yours</a></p>
+      <p class="svc-note">Custom quote after a free walkthrough. <a href="#walkthrough">Request a free walkthrough for your business</a></p>
     </div>
   </section>
 
   <section class="sec projects" id="projects">
     <div class="wrap">
-      <div class="sec-head"><h2>Recent projects</h2></div>
+      <div class="sec-head"><h2>Check out recent projects we've completed</h2><p class="lead">Here are three of them. We clean for many more businesses across the Twin Cities too. Tap any photo to see it larger.</p></div>
 
       <article class="case">
         <div class="case-lead">
@@ -358,7 +360,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <div class="refs">
-        <p>References available upon request.</p>
+        <p>These are just a few of the businesses we clean for.<br>References available upon request.</p>
         <a class="btn btn-dark" href="/client-references.pdf" target="_blank" rel="noopener">Download our client references (PDF)</a>
       </div>
     </div>
@@ -382,13 +384,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="sec serve">
     <div class="wrap">
       <h2>Who we serve</h2>
-      <ul><li>Property managers</li><li>General contractors</li><li>Offices</li><li>Medical and dental clinics</li><li>Retail</li><li>Restaurants</li><li>Daycares</li><li>Churches</li></ul>
+      <ul><li>Property managers</li><li>General contractors</li><li>Offices</li><li>Medical and dental clinics</li><li>Retail</li><li>Restaurants</li><li>Daycares</li><li>Churches</li><li>And many more</li></ul>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap">
-      <h2>Need a reliable cleaning vendor?</h2>
+      <div><h2>Need a reliable cleaning vendor?</h2><p class="band-sub">Request a free walkthrough for your business. We come to you, look at the space and send a written proposal.</p></div>
       <div class="btn-row">
         <a class="btn btn-light" href="#walkthrough">Request a Free Walkthrough</a>
         <a class="btn btn-line" href="tel:6124997246">Call (612) 499-7246</a>
@@ -399,7 +401,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="sec request" id="walkthrough">
     <div class="wrap request-grid">
       <div>
-        <h2>Request a free walkthrough</h2>
+        <h2>Request a free walkthrough for your business</h2>
         <p class="lead">Tell us about your space. We will reach out to set a time to see it, then send you a written proposal.</p>
         <address class="request-contact">
           <a href="tel:6124997246">(612) 499-7246</a><br>
@@ -411,6 +413,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <!-- Netlify Forms picks this form up at deploy time from data-netlify -->
         <form name="commercial-walkthrough" method="POST" action="/commercial" data-netlify="true" netlify-honeypot="bot-field" id="walkthrough-form">
           <input type="hidden" name="form-name" value="commercial-walkthrough">
+          <input type="hidden" name="subject" value="New commercial walkthrough request from thecleancrewmn.com">
           <input type="hidden" name="clientType" value="Commercial">
           <p hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
